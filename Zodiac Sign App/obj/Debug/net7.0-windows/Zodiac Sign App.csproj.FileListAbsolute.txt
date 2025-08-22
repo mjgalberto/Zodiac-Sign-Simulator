@@ -1,0 +1,17 @@
+C:\Users\Acer\source\repos\Zodiac Sign App\bin\Debug\net7.0-windows\Zodiac Sign App.exe
+C:\Users\Acer\source\repos\Zodiac Sign App\bin\Debug\net7.0-windows\Zodiac Sign App.deps.json
+C:\Users\Acer\source\repos\Zodiac Sign App\bin\Debug\net7.0-windows\Zodiac Sign App.runtimeconfig.json
+C:\Users\Acer\source\repos\Zodiac Sign App\bin\Debug\net7.0-windows\Zodiac Sign App.dll
+C:\Users\Acer\source\repos\Zodiac Sign App\bin\Debug\net7.0-windows\Zodiac Sign App.pdb
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac_Sign_App.Form1.resources
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.csproj.GenerateResource.cache
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.dll
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\refint\Zodiac Sign App.dll
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.pdb
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac Sign App.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\ref\Zodiac Sign App.dll
+C:\Users\Acer\source\repos\Zodiac Sign App\obj\Debug\net7.0-windows\Zodiac_Sign_App.Properties.Resources.resources
